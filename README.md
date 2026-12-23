@@ -1,6 +1,8 @@
-# genealogy.os
+# Árbol Genealógico
 
 > Collaborative family tree editor — Angular 21 · D3.js · Angular Material · IndexedDB
+
+**Demo:** https://nonodev96.github.io/arbol-genealogico/
 
 A privacy-first, offline-capable SPA for building and exploring family trees. No server required — everything runs in the browser.
 

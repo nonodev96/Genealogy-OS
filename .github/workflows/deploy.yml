@@ -41,12 +41,12 @@ jobs:
         run: pnpm run build --base-href "/$REPO_NAME/"
 
       - name: Copy index.html to 404.html for SPA routing
-        run: cp dist/genealogy-os/browser/index.html dist/genealogy-os/browser/404.html
+        run: cp dist/arbol-genealogico/browser/index.html dist/arbol-genealogico/browser/404.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist/genealogy-os/browser
+          path: dist/arbol-genealogico/browser
 
   deploy:
     needs: build

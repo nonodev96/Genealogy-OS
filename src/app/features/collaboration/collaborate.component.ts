@@ -22,7 +22,7 @@ import { StorageService } from "@core/services/storage.service";
       <!-- Corner logo -->
       <div class="corner-logo">
         <span class="logo-mark">⬡</span>
-        <span class="logo-txt">genealogy.os</span>
+        <span class="logo-txt">árbol.genealógico</span>
       </div>
 
       <!-- Terminal card -->

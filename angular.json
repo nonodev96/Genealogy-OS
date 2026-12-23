@@ -6,7 +6,7 @@
 	},
 	"newProjectRoot": "projects",
 	"projects": {
-		"genealogy-os": {
+		"arbol-genealogico": {
 			"projectType": "application",
 			"schematics": {
 				"@schematics/angular:component": {
@@ -40,7 +40,7 @@
 					},
 					"configurations": {
 						"production": {
-							"baseHref": "/Genealogy-OS/",
+							"baseHref": "/arbol-genealogico/",
 							"budgets": [
 								{
 									"type": "initial",
@@ -67,10 +67,10 @@
 					"builder": "@angular/build:dev-server",
 					"configurations": {
 						"production": {
-							"buildTarget": "genealogy-os:build:production"
+							"buildTarget": "arbol-genealogico:build:production"
 						},
 						"development": {
-							"buildTarget": "genealogy-os:build:development"
+							"buildTarget": "arbol-genealogico:build:development"
 						}
 					},
 					"defaultConfiguration": "development"

@@ -177,7 +177,7 @@ export class ImportDialogComponent {
       <header class="dash-header">
         <div class="logo">
           <span class="logo-mark">⬡</span>
-          <span class="logo-text">genealogy<span class="logo-accent">.</span>os</span>
+          <span class="logo-text">árbol<span class="logo-accent">.</span>genealógico</span>
         </div>
         <nav class="header-nav">
           <span class="nav-item glyph-label">v1.0.0</span>

@@ -12,7 +12,7 @@ export const APP_ROUTES: Routes = [
 			import("./features/dashboard/dashboard.component").then(
 				(m) => m.DashboardComponent,
 			),
-		title: "Mis árboles - GenealogíaApp",
+		title: "Mis árboles - Árbol Genealógico",
 	},
 	{
 		path: "tree/:id",
@@ -20,7 +20,7 @@ export const APP_ROUTES: Routes = [
 			import("./features/tree-editor/tree-editor.component").then(
 				(m) => m.TreeEditorComponent,
 			),
-		title: "Editor de árbol - GenealogíaApp",
+		title: "Editor de árbol - Árbol Genealógico",
 	},
 	{
 		path: "collaborate",
@@ -28,7 +28,7 @@ export const APP_ROUTES: Routes = [
 			import("./features/collaboration/collaborate.component").then(
 				(m) => m.CollaborateComponent,
 			),
-		title: "Unirse al árbol - GenealogíaApp",
+		title: "Unirse al árbol - Árbol Genealógico",
 	},
 	{
 		path: "embed",
@@ -36,7 +36,7 @@ export const APP_ROUTES: Routes = [
 			import("./features/embed/embed.component").then(
 				(m) => m.EmbedComponent,
 			),
-		title: "Genealogy OS - Embedded Tree",
+		title: "Árbol Genealógico - Embedded Tree",
 	},
 	{
 		path: "**",
