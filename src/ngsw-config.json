@@ -17,24 +17,14 @@
     },
     {
       "name": "assets",
-      "installMode": "lazy",
+      "installMode": "prefetch",
       "updateMode": "prefetch",
       "resources": {
         "files": [
           "/assets/**",
-          "/*.(svg|cur|jpg|jpeg|png|apng|webp|avif|gif|otf|ttf|woff|woff2)"
+          "/icons/**",
+          "/media/*.woff2"
         ]
-      }
-    }
-  ],
-  "dataGroups": [
-    {
-      "name": "i18n",
-      "urls": ["/assets/i18n/**"],
-      "cacheConfig": {
-        "strategy": "freshness",
-        "maxSize": 20,
-        "maxAge": "1d"
       }
     }
   ]

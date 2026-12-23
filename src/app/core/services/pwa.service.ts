@@ -8,7 +8,6 @@ export class PwaService {
 	readonly canInstall$ = new BehaviorSubject<boolean>(false);
 
 	constructor() {
-		this.registerServiceWorker();
 		window.addEventListener("beforeinstallprompt", (e) => {
 			e.preventDefault();
 			this.deferredPrompt = e as BeforeInstallPromptEvent;
@@ -26,16 +25,6 @@ export class PwaService {
 		await this.deferredPrompt.userChoice;
 		this.deferredPrompt = null;
 		this.canInstall$.next(false);
-	}
-
-	private registerServiceWorker(): void {
-		if ("serviceWorker" in navigator) {
-			navigator.serviceWorker
-				.register("/ngsw-worker.js")
-				.catch((err) =>
-					console.warn("Service worker registration failed:", err),
-				);
-		}
 	}
 }
 

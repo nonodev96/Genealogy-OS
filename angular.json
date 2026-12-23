@@ -35,8 +35,22 @@
 								"output": "assets"
 							}
 						],
-						"styles": ["src/styles.scss"],
-					"serviceWorker": "src/ngsw-config.json"
+						"styles": [
+							"material-icons/iconfont/filled.css",
+							"@fontsource/share-tech-mono/latin-400.css",
+							"@fontsource/orbitron/latin-400.css",
+							"@fontsource/orbitron/latin-600.css",
+							"@fontsource/orbitron/latin-700.css",
+							"@fontsource/orbitron/latin-900.css",
+							"@fontsource/space-mono/latin-400.css",
+							"@fontsource/space-mono/latin-400-italic.css",
+							"@fontsource/space-mono/latin-700.css",
+							"@fontsource/space-mono/latin-ext-400.css",
+							"@fontsource/space-mono/latin-ext-400-italic.css",
+							"@fontsource/space-mono/latin-ext-700.css",
+							"src/styles.scss"
+						],
+						"serviceWorker": "src/ngsw-config.json"
 					},
 					"configurations": {
 						"production": {
