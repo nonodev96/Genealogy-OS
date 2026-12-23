@@ -36,7 +36,9 @@ jobs:
         run: pnpm install
 
       - name: Build
-        run: pnpm run build
+        env:
+          REPO_NAME: ${{ github.event.repository.name }}
+        run: pnpm run build --base-href "/$REPO_NAME/"
 
       - name: Copy index.html to 404.html for SPA routing
         run: cp dist/genealogy-os/browser/index.html dist/genealogy-os/browser/404.html
