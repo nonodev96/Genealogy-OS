@@ -1,7 +1,7 @@
 {
-  "name": "Genealogy OS",
-  "short_name": "GenealOS",
-  "start_url": "/",
+  "name": "Árbol Genealógico",
+  "short_name": "Árbol",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#0d0d0d",
   "theme_color": "#ff3333",

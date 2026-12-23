@@ -89,7 +89,7 @@ import { ConfirmDialogComponent } from "../../shared/confirm-dialog.component";
           <span>←</span>
         </button>
         <div class="header-breadcrumb">
-          <span class="bc-root">genealogy.os</span>
+          <span class="bc-root">árbol.genealógico</span>
           <span class="bc-sep">/</span>
           <span class="bc-name">{{ tree.name }}</span>
         </div>

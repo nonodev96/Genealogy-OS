@@ -1,4 +1,4 @@
-# GenealogíaApp — Especificación Técnica Completa
+# Árbol Genealógico — Especificación Técnica Completa
 
 > Árbol genealógico colaborativo con relaciones relativas · Angular 17 · D3.js · Angular Material
 
@@ -6,7 +6,7 @@
 
 ## 1. Visión general
 
-GenealogíaApp es una SPA (Single Page Application) desarrollada íntegramente en **Angular 17 (standalone components)** que permite:
+Árbol Genealógico es una SPA (Single Page Application) desarrollada íntegramente en **Angular 17 (standalone components)** que permite:
 
 - Gestionar múltiples **proyectos** (árboles genealógicos independientes).
 - Modelar personas y sus relaciones mediante un **grafo de vínculos relativos** (no posiciones absolutas).
@@ -406,4 +406,4 @@ firebase deploy
 
 ---
 
-*Generado automáticamente — GenealogíaApp v1.0 — Angular 17 + D3.js + Angular Material*
+*Generado automáticamente — Árbol Genealógico v1.0 — Angular 17 + D3.js + Angular Material*

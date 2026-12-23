@@ -34,8 +34,8 @@ import { TreeCanvasComponent } from "../tree-editor/tree-canvas/tree-canvas.comp
         </app-tree-canvas>
       </div>
       <div class="embed-footer">
-        <a href="https://github.com/Genealogy-OS" target="_blank" rel="noopener noreferrer"
-          class="embed-credit">Made with Genealogy OS</a>
+        <a href="https://github.com/nonodev96/arbol-genealogico" target="_blank" rel="noopener noreferrer"
+          class="embed-credit">Made with Árbol Genealógico</a>
       </div>
     </div>
     } @else {
